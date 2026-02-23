@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpadeFitz | Luxury Streetwear</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Montserrat', sans-serif; background: #0a0a0a; color: #fff; }
+        
+        /* Nav */
+        nav { position: fixed; top: 0; width: 100%; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; background: rgba(10,10,10,0.9); backdrop-filter: blur(10px); z-index: 100; }
+        .logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 700; letter-spacing: 3px; }
+        .logo svg { width: 30px; height: 30px; fill: #fff; }
+        .nav-links { display: flex; gap: 30px; list-style: none; }
+        .nav-links a { color: #fff; text-decoration: none; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; }
+        
+        /* Hero */
+        .hero { height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%); position: relative; }
+        .hero::before { content: ''; position: absolute; width: 100%; height: 100%; background: radial-gradient(circle at center, transparent 0%, #0a0a0a 70%); }
+        .hero-spade { width: 100px; height: 100px; fill: #fff; margin-bottom: 30px; animation: fadeIn 1s ease; }
+        .hero h1 { font-family: 'Playfair Display', serif; font-size: clamp(36px, 8vw, 72px); letter-spacing: 8px; margin-bottom: 20px; position: relative; }
+        .hero p { font-size: 14px; letter-spacing: 6px; color: #888; margin-bottom: 40px; text-transform: uppercase; }
+        .cta { padding: 16px 40px; border: 1px solid #fff; color: #fff; text-decoration: none; font-size: 12px; letter-spacing: 3px; text-transform: uppercase; transition: 0.3s; }
+        .cta:hover { background: #fff; color: #000; }
+        
+        /* Products */
+        .featured { padding: 100px 50px; }
+        .section-title { text-align: center; font-family: 'Playfair Display', serif; font-size: 36px; letter-spacing: 4px; margin-bottom: 60px; }
+        .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto; }
+        .product { background: #141414; transition: 0.3s; }
+        .product:hover { transform: translateY(-10px); }
+        .product-img { width: 100%; aspect-ratio: 3/4; background: #1a1a1a; display: flex; align-items: center; justify-content: center; }
+        .product-img svg { width: 50px; height: 50px; fill: #333; }
+        .product-info { padding: 20px; text-align: center; }
+        .product-name { font-size: 14px; letter-spacing: 2px; margin-bottom: 8px; }
+        .product-price { color: #888; font-size: 14px; }
+        
+        /* Story */
+        .story { padding: 100px 50px; background: #141414; text-align: center; }
+        .story h2 { font-family: 'Playfair Display', serif; font-size: 32px; letter-spacing: 4px; margin-bottom: 20px; }
+        .story p { max-width: 600px; margin: 0 auto; color: #888; line-height: 1.8; }
+        
+        /* Newsletter */
+        .newsletter { padding: 80px 50px; text-align: center; }
+        .newsletter h3 { font-size: 24px; letter-spacing: 4px; margin-bottom: 30px; }
+        .newsletter input { padding: 15px 20px; background: transparent; border: 1px solid #333; color: #fff; width: 300px; margin-right: 10px; }
+        .newsletter button { padding: 15px 30px; background: #fff; border: none; color: #000; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; }
+        
+        /* Footer */
+        footer { padding: 50px; background: #0a0a0a; text-align: center; border-top: 1px solid #1a1a1a; }
+        footer p { color: #555; font-size: 12px; letter-spacing: 2px; }
+        
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            nav { padding: 20px; }
+            .hero h1 { letter-spacing: 4px; }
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="logo">
+            <svg viewBox="0 0 24 24"><path d="M12 2L2 8v2h2v10h2v-6h4v6h2V10h2V8L12 2zm0 4l6 4v2h-2v8h-2v-6H8v6H6v-8H4v-2l6-4z"/></svg>
+            SPADEFITZ
+        </div>
+        <ul class="nav-links">
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">Collection</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <svg class="hero-spade" viewBox="0 0 24 24"><path d="M12 2L2 8v2h2v10h2v-6h4v6h2V10h2V8L12 2zm0 4l6 4v2h-2v8h-2v-6H8v6H6v-8H4v-2l6-4z"/></svg>
+        <h1>Built Different.<br>Worn Bold.</h1>
+        <p>Luxury Streetwear</p>
+        <a href="#" class="cta">Shop Collection</a>
+    </section>
+
+    <section class="featured">
+        <h2 class="section-title">Featured Collection</h2>
+        <div class="products">
+            <div class="product">
+                <div class="product-img"><svg viewBox="0 0 24 24"><path d="M12 2L2 8v2h2v10h2v-6h4v6h2V10h2V8L12 2z"/></svg></div>
+                <div class="product-info">
+                    <h3>Oversized Tee</h3>
+                    <p class="product-price">$89</p>
+                </div>
+            </div>
+            <div class="product">
+                <div class="product-img"><svg viewBox="0 0 24 24"><path d="M12 2L2 8v2h2v10h2v-6h4v6h2V10h2V8L12 2z"/></svg></div>
+                <div class="product-info">
+                    <h3>Signature Hoodie</h3>
+                    <p class="product-price">$189</p>
+                </div>
+            </div>
+            <div class="product">
+                <div class="product-img"><svg viewBox="0 0 24 24"><path d="M12 2L2 8v2h2v10h2v-6h4v6h2V10h2V8L12 2z"/></svg></div>
+                <div class="product-info">
+                    <h3>Premium Jacket</h3>
+                    <p class="product-price">$299</p>
+                </div>
+            </div>
+            <div class="product">
+                <div class="product-img"><svg viewBox="0 0 24 24"><path d="M12 2L2 8v2h2v10h2v-6h4v6h2V10h2V8L12 2z"/></svg></div>
+                <div class="product-info">
+                    <h3>Limited Edition Cap</h3>
+                    <p class="product-price">$59</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="story">
+        <h2>The Meaning of the Spade</h2>
+        <p>SpadeFitz represents the fusion of power, identity, and confidence. Born from the streets, designed for the bold. Every piece is crafted with precision, every detail speaks of exclusivity. This isn't just fashion—it's a statement.</p>
+    </section>
+
+    <section class="newsletter">
+        <h3>Join the Inner Circle</h3>
+        <form>
+            <input type="email" placeholder="Enter your email">
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 SpadeFitz. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>
